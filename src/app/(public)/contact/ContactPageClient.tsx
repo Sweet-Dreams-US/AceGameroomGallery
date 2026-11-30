@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react"
 import { useSearchParams } from "next/navigation"
+import { saveInquiry } from "@/lib/inquiries"
 import { motion, AnimatePresence } from "framer-motion"
 import Link from "next/link"
 import { BRAND_IMAGES, withAssetBasePath } from "@/lib/brand-images"
@@ -32,20 +33,6 @@ const INTEREST_OPTIONS = [
   "Services",
 ]
 
-// Matches the admin dashboard's Inquiry shape so saved messages appear in /admin.
-type Inquiry = {
-  id: string
-  name: string
-  email: string
-  phone: string | null
-  message: string
-  product_ids: string[]
-  is_read: boolean
-  is_archived: boolean
-  created_at: string
-  // Extra field local to this form — admin ignores unknown fields.
-  interest?: string
-}
 
 export default function ContactPageClient() {
   const searchParams = useSearchParams()
@@ -101,34 +88,7 @@ export default function ContactPageClient() {
 
     // Simulate brief async to show the loading state cleanly
     setTimeout(() => {
-      const trimmedPhone = phone.trim()
-      const bodyWithInterest =
-        interest && interest !== "Not sure yet"
-          ? `[Interested in: ${interest}]\n\n${message.trim()}`
-          : message.trim()
-
-      const inquiry: Inquiry = {
-        id: `ace-${Date.now()}-${Math.random().toString(36).slice(2, 8)}`,
-        name: name.trim(),
-        email: email.trim(),
-        phone: trimmedPhone || null,
-        message: bodyWithInterest,
-        product_ids: [],
-        is_read: false,
-        is_archived: false,
-        created_at: new Date().toISOString(),
-        interest,
-      }
-
-      try {
-        const raw = typeof window !== "undefined" ? window.localStorage.getItem("ace-inquiries") : null
-        const existing: Inquiry[] = raw ? JSON.parse(raw) : []
-        existing.push(inquiry)
-        window.localStorage.setItem("ace-inquiries", JSON.stringify(existing))
-      } catch {
-        // localStorage may be unavailable (private mode) — fail silently; UX continues
-      }
-
+      saveInquiry({ name, email, phone, interest, message })
       setIsSubmitting(false)
       setSubmitted(true)
     }, 600)

@@ -104,7 +104,7 @@ export function ShowroomCta() {
                 Get Directions
                 <ArrowUpRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
               </a>
-              <Link href="/contact" className="btn-secondary">
+              <Link href="/contact" data-quote="" className="btn-secondary">
                 Request a Quote
               </Link>
             </div>

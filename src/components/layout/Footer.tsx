@@ -43,7 +43,7 @@ const FOOTER_COLS = [
     title: "Connect",
     links: [
       { label: "Contact", href: "/contact" },
-      { label: "Request a Quote", href: "/contact" },
+      { label: "Request a Quote", href: "/contact", quote: true },
       { label: "Dart League", href: "/dart-league" },
       { label: "Financing", href: "/contact" },
     ],
@@ -122,6 +122,7 @@ export function Footer() {
                   <li key={link.label}>
                     <Link
                       href={link.href}
+                      data-quote={"quote" in link && link.quote ? "" : undefined}
                       className="text-sm text-[#3d3834] hover:text-[#c0392b] transition-colors link-underline"
                     >
                       {link.label}

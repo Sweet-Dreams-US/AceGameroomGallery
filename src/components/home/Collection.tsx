@@ -42,10 +42,10 @@ const CATEGORIES = [
   },
 ]
 
-/** Six category tiles sized to fit one screen, below the fixed nav. */
+/** Six category tiles sized to fit one screen, between the fixed nav and the form dock. */
 export function Collection() {
   return (
-    <section className="bg-[#ebe4d6] h-[calc(100svh-5rem)] lg:h-[calc(100svh-6rem)] min-h-[560px] max-h-[1000px] py-6 lg:py-8 flex flex-col">
+    <section className="bg-[#ebe4d6] h-[calc(100svh-12rem)] lg:h-[calc(100svh-11rem)] min-h-[480px] max-h-[1000px] py-6 lg:py-8 flex flex-col">
       <div className="max-w-[1600px] w-full mx-auto px-6 lg:px-10 flex-1 min-h-0 flex flex-col">
         <div className="flex items-end justify-between gap-6 mb-4 lg:mb-6">
           <h2 className="font-playfair text-3xl lg:text-5xl font-bold text-[#1a1612] leading-none">

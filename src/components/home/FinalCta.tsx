@@ -22,10 +22,10 @@ export function FinalCta() {
       {/* Hand-painted ACE wordmark watermark, large and faint behind the headline */}
       <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
         <img
-          src={withAssetBasePath(BRAND_IMAGES.aceMarkPainted)}
+          src={withAssetBasePath(BRAND_IMAGES.aceLogoLight)}
           alt=""
           aria-hidden="true"
-          className="w-[80%] md:w-[60%] max-w-[700px] opacity-[0.06] mix-blend-screen"
+          className="w-[80%] md:w-[60%] max-w-[700px] opacity-[0.06]"
         />
       </div>
 
@@ -73,7 +73,7 @@ export function FinalCta() {
           </p>
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-16">
-            <Link href="/contact" className="btn-primary group">
+            <Link href="/contact" data-quote="" className="btn-primary group">
               Request a Quote
               <ArrowUpRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
             </Link>

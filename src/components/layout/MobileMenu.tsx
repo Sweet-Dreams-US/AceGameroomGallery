@@ -183,6 +183,7 @@ export function MobileMenu({ isOpen, onClose, navLinks, categories }: MobileMenu
 
             <Link
               href="/contact"
+              data-quote=""
               onClick={handleClose}
               className="btn-primary w-full justify-center mt-6"
             >

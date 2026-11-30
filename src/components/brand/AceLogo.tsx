@@ -1,4 +1,5 @@
 import Image from "next/image"
+import { BRAND_IMAGES, withAssetBasePath } from "@/lib/brand-images"
 
 interface AceLogoProps {
   /** Use the official ACE PNG artwork (default) or render as text */
@@ -31,8 +32,9 @@ export function AceLogo({
   if (variant === "mark") {
     return (
       <span className={`inline-flex flex-col items-start leading-[0.85] ${className}`}>
+        {/* The real ACE logo, redrawn as a transparent SVG so it sits on any background */}
         <Image
-          src="https://www.acegameroom.com/data/logo.png"
+          src={withAssetBasePath(BRAND_IMAGES.aceLogo)}
           alt="Ace Game Room Gallery"
           width={s.img}
           height={Math.round(s.img * 0.39)}

@@ -30,7 +30,8 @@ export function CategoryShowcasePage({
         />
         <div className="absolute inset-0 bg-gradient-to-t from-[#0a0a0a] via-[#0a0a0a]/60 to-[#0a0a0a]/10" />
 
-        <div className="relative max-w-[1200px] mx-auto px-6 lg:px-10 pb-14 lg:pb-20 w-full">
+        {/* Bottom padding keeps the buttons clear of the form dock */}
+        <div className="relative max-w-[1200px] mx-auto px-6 lg:px-10 pb-36 lg:pb-28 w-full">
           <nav aria-label="Breadcrumb" className="flex items-center gap-3 text-sm mb-6">
             <Link href="/" className="text-white/70 hover:text-[#d4a843] transition-colors">
               Home
@@ -49,7 +50,7 @@ export function CategoryShowcasePage({
             {showcase.intro}
           </p>
           <div className="flex flex-col sm:flex-row gap-4">
-            <Link href={quoteHref(showcase.interest)} className="btn-primary">
+            <Link href={quoteHref(showcase.interest)} data-quote="" className="btn-primary">
               Request a Quote
             </Link>
             <a
@@ -125,7 +126,7 @@ export function CategoryShowcasePage({
               Not sure what you need?{" "}
               <span className="ace-gradient-text italic">Ask us.</span>
             </h2>
-            <Link href={quoteHref(showcase.interest)} className="btn-primary">
+            <Link href={quoteHref(showcase.interest)} data-quote="" className="btn-primary">
               Request a Quote
             </Link>
           </div>
@@ -210,7 +211,7 @@ function TypeRow({
           </div>
         )}
 
-        <Link href={quoteHref(interest, type.name)} className="btn-secondary">
+        <Link href={quoteHref(interest, type.name)} data-quote="" className="btn-secondary">
           Ask about {type.name.toLowerCase()}
         </Link>
       </div>

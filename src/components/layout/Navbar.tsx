@@ -105,6 +105,7 @@ export function Navbar() {
               <CartButton />
               <Link
                 href="/contact"
+                data-quote=""
                 className="hidden md:inline-flex btn-primary !py-3 !px-6 text-xs"
               >
                 Request a Quote

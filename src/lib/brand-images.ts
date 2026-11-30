@@ -49,6 +49,10 @@ export const BRAND_IMAGES = {
   aceMarkFelt: `${BASE}/ace-mark-felt.png`,
   // ACE wordmark on dark wood — for crimson/dark sections
   aceMarkDark: `${BASE}/ace-mark-dark.png`,
+  // The real ACE logo, redrawn as a transparent SVG. Dark tagline, for light backgrounds.
+  aceLogo: `${BASE}/ace-logo.svg`,
+  // Same logo with a cream tagline, for dark backgrounds.
+  aceLogoLight: `${BASE}/ace-logo-light.svg`,
 
   // ===== Per-page hero headers =====
   // About — heritage / family-business / patina-of-decades feel

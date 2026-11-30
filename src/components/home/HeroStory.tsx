@@ -201,7 +201,7 @@ export function HeroStory() {
 
         {/* Panel 1: welcome */}
         <div ref={welcomeRef} className="absolute inset-0 flex items-center">
-          <div className="max-w-[1600px] mx-auto px-6 lg:px-10 w-full pt-20 lg:pt-24">
+          <div className="max-w-[1600px] mx-auto px-6 lg:px-10 w-full pt-20 pb-36 lg:pt-24 lg:pb-24">
             <div className="max-w-3xl">
               <div className="flex items-center gap-4 mb-5 sm:mb-8">
                 <div className="flex items-center gap-1.5">
