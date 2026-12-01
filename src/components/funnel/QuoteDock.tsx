@@ -156,18 +156,18 @@ export function QuoteDock() {
       {/* The bar */}
       {!sentThisVisit && (
         <div
-          className="fixed z-[35] inset-x-0 bottom-0 bg-[#1a1612] text-[#f5efe6] rounded-t-2xl shadow-[0_-8px_30px_rgba(0,0,0,0.25)] px-4 pt-2.5 pb-[calc(0.625rem+env(safe-area-inset-bottom))] lg:left-1/2 lg:right-auto lg:bottom-4 lg:w-[760px] lg:-translate-x-1/2 lg:rounded-2xl lg:px-5 lg:py-3 lg:flex lg:items-center lg:gap-4"
+          className="fixed z-[35] inset-x-0 bottom-0 bg-[#f1c40f] text-[#1a1612] rounded-t-2xl shadow-[0_-8px_30px_rgba(0,0,0,0.25)] px-4 pt-2.5 pb-[calc(0.625rem+env(safe-area-inset-bottom))] lg:left-1/2 lg:right-auto lg:bottom-4 lg:w-[760px] lg:-translate-x-1/2 lg:rounded-2xl lg:px-5 lg:py-3 lg:flex lg:items-center lg:gap-4"
           inert={isOpen}
           aria-hidden={isOpen}
         >
-          <p className="text-[13px] lg:text-sm font-medium mb-1.5 lg:mb-0 lg:shrink-0">What are you shopping for?</p>
+          <p className="text-[13px] lg:text-sm font-semibold mb-1.5 lg:mb-0 lg:shrink-0">What are you shopping for?</p>
           <div className="grid grid-cols-3 gap-1.5 lg:gap-2 lg:flex lg:flex-1 lg:justify-end">
             {CHOICES.map((choice) => (
               <button
                 key={choice.label}
                 type="button"
                 onClick={() => openDock({ interest: choice.interest })}
-                className="m-0 px-2 py-1.5 lg:py-2 lg:px-3 text-[13px] leading-tight normal-case border border-[#f5efe6]/25 rounded-lg text-[#f5efe6] hover:border-[#d4a843] hover:text-[#f1c40f] transition-colors"
+                className="m-0 px-2 py-1.5 lg:py-2 lg:px-3 text-[13px] leading-tight normal-case border border-[#1a1612]/30 rounded-lg text-[#1a1612] bg-[#f1c40f] hover:bg-[#1a1612] hover:border-[#1a1612] hover:text-[#f1c40f] transition-colors"
               >
                 {choice.label}
               </button>

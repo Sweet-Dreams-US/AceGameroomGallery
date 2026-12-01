@@ -17,6 +17,7 @@ const nextConfig: NextConfig = {
       { protocol: "http", hostname: "www.acegameroom.com" },
       { protocol: "https", hostname: "acegameroom.com" },
       { protocol: "http", hostname: "acegameroom.com" },
+      { protocol: "https", hostname: "nxhwqtqroyerbbklywyn.supabase.co" },
       { protocol: "https", hostname: "images.unsplash.com" },
       { protocol: "https", hostname: "plus.unsplash.com" },
     ],
