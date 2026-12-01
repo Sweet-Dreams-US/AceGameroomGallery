@@ -7,7 +7,7 @@ import { BRAND_IMAGES, withAssetBasePath } from "@/lib/brand-images"
 
 export function FinalCta() {
   return (
-    <section className="dark-section py-32 lg:py-48 relative overflow-hidden">
+    <section className="dark-section py-24 lg:py-32 relative overflow-hidden">
       {/* Background — Higgsfield pool table corner banner */}
       <div
         className="absolute inset-0 opacity-[0.18]"
@@ -50,11 +50,8 @@ export function FinalCta() {
             ))}
           </div>
 
-          <p className="eyebrow mb-6">FAMILY OWNED · FORT WAYNE · EST. 1992</p>
-
-          <h2 className="font-playfair font-black leading-[0.95] text-[#f5f1ea] mb-10 text-[clamp(3rem,10vw,9rem)]">
-            Come build<br />
-            the room your<br />
+          <h2 className="font-playfair font-black leading-[0.95] text-[#f5f1ea] mb-10 text-[clamp(3rem,8vw,7rem)]">
+            Get a{" "}
             <span
               className="ace-gradient-text italic"
               style={{
@@ -62,15 +59,9 @@ export function FinalCta() {
                   "drop-shadow(0 3px 0 rgba(92, 30, 12, 0.55)) drop-shadow(0 8px 24px rgba(192, 57, 43, 0.3))",
               }}
             >
-              family gathers in.
+              free quote.
             </span>
           </h2>
-
-          <p className="text-lg lg:text-xl text-[#a8a198] font-light max-w-2xl mx-auto leading-relaxed mb-12">
-            A pool table is a 30-year decision. So is a swingset. So is the bar
-            your kids will grow up watching you pour drinks behind.
-            <span className="text-[#f5f1ea]"> Make them once. Make them right.</span>
-          </p>
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-16">
             <Link href="/contact" data-quote="" className="btn-primary group">

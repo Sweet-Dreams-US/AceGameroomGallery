@@ -7,45 +7,39 @@ import { ArrowUpRight } from "lucide-react"
 import { BRAND_IMAGES } from "@/lib/brand-images"
 
 /**
- * What Ace offers beyond the products themselves, as a big type index.
+ * Ace's services, as a big type index.
  * On desktop, hovering or focusing a title swaps the large photo and caption.
  * On phones, each title carries its own photo and description.
  */
 
 const OFFERINGS = [
   {
-    title: "The Showroom",
-    body: "Walk the floor, play the games, and talk to people who know them. Open Monday to Saturday.",
-    image: BRAND_IMAGES.heroShowroom,
-    href: "/experience",
-  },
-  {
     title: "Delivery & Setup",
-    body: "We bring it to your home and set it up where you want it, from pool tables to basketball goals.",
+    body: "We deliver and set up everything we sell.",
     image: BRAND_IMAGES.poolTableDetail,
     href: "/services",
   },
   {
-    title: "Moves & Re-Felting",
-    body: "Moving a table, or bringing an old one back to life? We take it apart, move it, and put on new cloth.",
+    title: "Table Moves & Re-Felting",
+    body: "Pool table moves, new cloth, and repairs.",
     image: BRAND_IMAGES.headerServices,
     href: "/services",
   },
   {
-    title: "Pinball & Game Repair",
-    body: "Routine maintenance and repairs that keep your machines playing the way they should.",
+    title: "Game Repair",
+    body: "Pinball and arcade repair and maintenance.",
     image: BRAND_IMAGES.pinballArcade,
     href: "/services",
   },
   {
     title: "Playset Installation",
-    body: "Our crew builds your Rainbow playset in your yard, so you don't lose a weekend to it.",
+    body: "We build your Rainbow playset in your yard.",
     image: BRAND_IMAGES.playsetCedar,
     href: "/playsets",
   },
   {
     title: "Pool & Dart Leagues",
-    body: "Join a league and keep playing, with schedules, standings, and stats all season.",
+    body: "Weekly leagues with schedules and standings.",
     image: BRAND_IMAGES.cuesDisplay,
     href: "/pool-league",
   },
@@ -61,13 +55,7 @@ export function Offerings() {
 
       <div className="relative max-w-[1600px] mx-auto px-6 lg:px-10 grid lg:grid-cols-12 gap-10 lg:gap-14 items-stretch">
         <div className="lg:col-span-7">
-          <div className="flex items-center gap-3 mb-4">
-            <span className="w-3 h-3 rotate-45 bg-[#f1c40f]" />
-            <p className="font-display tracking-[0.3em] text-xs text-[#f1c40f]">WHAT WE OFFER</p>
-          </div>
-          <h2 className="font-editorial text-3xl lg:text-5xl text-[#f5efe6] leading-tight mb-8 lg:mb-10">
-            From the showroom floor <span className="italic text-[#f1c40f]">to your home.</span>
-          </h2>
+          <h2 className="font-editorial text-4xl lg:text-6xl text-[#f5efe6] leading-tight mb-8 lg:mb-10">Services</h2>
 
           <ol className="border-t border-[#f5efe6]/20">
             {OFFERINGS.map((offering, index) => {

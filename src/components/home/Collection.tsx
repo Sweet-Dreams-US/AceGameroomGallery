@@ -48,12 +48,7 @@ export function Collection() {
     <section className="bg-[#ebe4d6] h-[calc(100svh-12rem)] lg:h-[calc(100svh-11rem)] min-h-[480px] max-h-[1000px] py-6 lg:py-8 flex flex-col">
       <div className="max-w-[1600px] w-full mx-auto px-6 lg:px-10 flex-1 min-h-0 flex flex-col">
         <div className="flex items-end justify-between gap-6 mb-4 lg:mb-6">
-          <h2 className="font-playfair text-3xl lg:text-5xl font-bold text-[#1a1612] leading-none">
-            Browse by <span className="gold-gradient-text italic">category.</span>
-          </h2>
-          <p className="hidden md:block text-[#6b655e] font-light">
-            Find yours, then come see it in person.
-          </p>
+          <h2 className="font-playfair text-3xl lg:text-5xl font-bold text-[#1a1612] leading-none">Shop by category</h2>
         </div>
 
         <div className="flex-1 min-h-0 grid grid-cols-2 lg:grid-cols-3 grid-rows-3 lg:grid-rows-2 gap-3 lg:gap-4">

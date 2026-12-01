@@ -1,14 +1,15 @@
 "use client"
 
-import { useEffect, useRef, useSyncExternalStore, type ReactNode } from "react"
+import { useEffect, useRef, useSyncExternalStore } from "react"
 import Link from "next/link"
-import { ArrowDown, ArrowUpRight } from "lucide-react"
+import { ArrowDown, ArrowUpRight, Check } from "lucide-react"
 import { withAssetBasePath } from "@/lib/brand-images"
 
 /**
  * Homepage scroll film. Scrolling scrubs through two videos that join
  * seamlessly: a showroom push-in to the felt, then the felt becoming a lawn
- * and a playset. Three text panels fade in and out over the top.
+ * and a playset. The welcome panel, then the two current deals, fade in and
+ * out over the top.
  *
  * Every frame in these videos is a keyframe, so seeking is fast. Re-encode any
  * replacement video the same way (ffmpeg: -g 1 -bf 0 -movflags +faststart).
@@ -83,8 +84,8 @@ export function HeroStory() {
   const firstVideoRef = useRef<HTMLVideoElement>(null)
   const secondVideoRef = useRef<HTMLVideoElement>(null)
   const welcomeRef = useRef<HTMLDivElement>(null)
-  const philosophyRef = useRef<HTMLDivElement>(null)
-  const legacyRef = useRef<HTMLDivElement>(null)
+  const poolDealRef = useRef<HTMLDivElement>(null)
+  const playsetDealRef = useRef<HTMLDivElement>(null)
   const scrollCueRef = useRef<HTMLDivElement>(null)
 
   useEffect(() => {
@@ -94,10 +95,10 @@ export function HeroStory() {
     const firstVideo = firstVideoRef.current
     const secondVideo = secondVideoRef.current
     const welcome = welcomeRef.current
-    const philosophy = philosophyRef.current
-    const legacy = legacyRef.current
+    const poolDeal = poolDealRef.current
+    const playsetDeal = playsetDealRef.current
     const scrollCue = scrollCueRef.current
-    if (!section || !firstVideo || !secondVideo || !welcome || !philosophy || !legacy || !scrollCue) return
+    if (!section || !firstVideo || !secondVideo || !welcome || !poolDeal || !playsetDeal || !scrollCue) return
 
     const firstScrub = createScrubber(firstVideo)
     const secondScrub = createScrubber(secondVideo)
@@ -136,9 +137,9 @@ export function HeroStory() {
         .to(scrollCue, { autoAlpha: 0, duration: 0.08 }, 0.01)
         // autoAlpha also takes the hero's links out of reach once it's faded.
         .to(welcome, { autoAlpha: 0, y: -60, duration: 0.12, ease: "power1.in" }, 0.2)
-        .fromTo(philosophy, { opacity: 0, y: 60 }, { opacity: 1, y: 0, duration: 0.12, ease: "power1.out" }, 0.3)
-        .to(philosophy, { opacity: 0, y: -60, duration: 0.1, ease: "power1.in" }, 0.55)
-        .fromTo(legacy, { opacity: 0, y: 60 }, { opacity: 1, y: 0, duration: 0.12, ease: "power1.out" }, 0.7)
+        .fromTo(poolDeal, { autoAlpha: 0, y: 60 }, { autoAlpha: 1, y: 0, duration: 0.12, ease: "power1.out" }, 0.3)
+        .to(poolDeal, { autoAlpha: 0, y: -60, duration: 0.1, ease: "power1.in" }, 0.55)
+        .fromTo(playsetDeal, { autoAlpha: 0, y: 60 }, { autoAlpha: 1, y: 0, duration: 0.12, ease: "power1.out" }, 0.7)
 
       cleanUpTimeline = () => {
         timeline.scrollTrigger?.kill()
@@ -212,13 +213,13 @@ export function HeroStory() {
                     />
                   ))}
                 </div>
-                <div className="scarcity-badge">ESTABLISHED 1992 · FORT WAYNE, INDIANA</div>
+                <div className="scarcity-badge">FORT WAYNE · SINCE 1992</div>
               </div>
 
-              <h1 className="hero-headline text-white mb-5 sm:mb-8 text-[min(10vw,7svh)] sm:text-[clamp(3rem,min(8vw,9.5svh),7rem)]">
-                A game room
+              <h1 className="hero-headline text-white mb-6 sm:mb-10 text-[min(11vw,8svh)] sm:text-[clamp(3rem,min(8vw,10svh),7rem)]">
+                Pool tables.
                 <br />
-                <span className="whitespace-nowrap">isn&apos;t decoration.</span>
+                Games.
                 <br />
                 <span
                   className="ace-gradient-text italic"
@@ -227,17 +228,9 @@ export function HeroStory() {
                       "drop-shadow(0 2px 0 rgba(92, 30, 12, 0.4)) drop-shadow(0 4px 14px rgba(192, 57, 43, 0.25))",
                   }}
                 >
-                  It&apos;s the heart
+                  Playsets.
                 </span>
-                <br />
-                <span className="text-[#f5f1ea]">of a home.</span>
               </h1>
-
-              {/* Hidden on very short screens so the buttons stay visible */}
-              <p className="text-base sm:text-lg lg:text-xl text-[#e8e2d5] font-light max-w-xl leading-relaxed mb-6 sm:mb-10 [@media(max-height:620px)]:hidden">
-                Pool tables. Pinball. Playsets. Basketball goals. For 32 years, Fort Wayne&apos;s
-                families have come to ACE to build the room where their family gathers.
-              </p>
 
               <div className="flex flex-col sm:flex-row sm:items-start gap-3 sm:gap-4">
                 <Link href="/collection" className="btn-primary group">
@@ -258,22 +251,22 @@ export function HeroStory() {
         {!isStatic && (
           <>
             {/* Panel 2: over the felt */}
-            <StoryPanel panelRef={philosophyRef} label="/ I — THE PHILOSOPHY" signature="— the ace difference">
-              We don&apos;t sell pool tables.
-              <br />
-              <span className="italic text-[#f1c40f]">We sell the reason</span>
-              <br />
-              you&apos;ll be home on <span className="whitespace-nowrap">Friday night.</span>
-            </StoryPanel>
+            <DealPanel
+              panelRef={poolDealRef}
+              label="DECEMBER DEAL"
+              title="Buy a pool table, get:"
+              perks={["Free ping pong conversion top", "Free accessory kit", "Free delivery"]}
+              href="/contact?interest=Billiards&about=the+pool+table+deal"
+            />
 
             {/* Panel 3: over the playset */}
-            <StoryPanel panelRef={legacyRef} label="/ II — THE LEGACY" signature="— the ace promise">
-              We don&apos;t sell playsets.
-              <br />
-              <span className="italic text-[#f1c40f]">We sell the yard</span>
-              <br />
-              your kids grow up in.
-            </StoryPanel>
+            <DealPanel
+              panelRef={playsetDealRef}
+              label="WINTER PLAYSET SALE"
+              title="$500 off playsets."
+              perks={["Free delivery", "Free build"]}
+              href="/contact?interest=Playsets&about=the+playset+sale"
+            />
 
             <div
               ref={scrollCueRef}
@@ -291,57 +284,54 @@ export function HeroStory() {
   )
 }
 
-function StoryPanel({
+function DealPanel({
   panelRef,
   label,
-  signature,
-  children,
+  title,
+  perks,
+  href,
 }: {
   panelRef: React.Ref<HTMLDivElement>
   label: string
-  signature: string
-  children: ReactNode
+  title: string
+  perks: string[]
+  href: string
 }) {
-  const diamonds = (
-    <div className="hidden sm:flex items-center gap-3 opacity-70" aria-hidden="true">
-      {[1, 2, 3].map((i) => (
-        <span
-          key={i}
-          className="w-2 h-2 rotate-45 bg-gradient-to-br from-[#e67e22] to-[#f1c40f] shadow-[0_1px_3px_rgba(0,0,0,0.5)]"
-        />
-      ))}
-    </div>
-  )
-
   return (
-    // Stacked above the welcome panel, so it must not catch that panel's clicks.
-    <div ref={panelRef} className="absolute inset-0 flex items-center opacity-0 pointer-events-none">
+    // Hidden until the film reaches it. Only the button takes clicks, so the
+    // welcome panel underneath stays usable.
+    <div ref={panelRef} className="invisible absolute inset-0 flex items-center opacity-0 pointer-events-none">
       {/* Keeps the text readable over the felt grid and the bright playset */}
       <div
-        className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(10,10,10,0.55)_0%,rgba(10,10,10,0.3)_50%,transparent_78%)]"
+        className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(10,10,10,0.6)_0%,rgba(10,10,10,0.35)_50%,transparent_80%)]"
         aria-hidden="true"
       />
-      <div className="relative max-w-[1600px] mx-auto px-6 lg:px-10 w-full">
-        <div className="max-w-4xl mx-auto text-center">
-          <div className="flex items-center justify-center gap-6 mb-8 sm:mb-10">
-            {diamonds}
-            <p className="font-display tracking-[0.18em] text-xs text-[#f1c40f] drop-shadow-[0_1px_6px_rgba(0,0,0,0.7)]">
-              {label}
-            </p>
-            {diamonds}
-          </div>
+      <div className="relative max-w-[1600px] mx-auto px-6 lg:px-10 w-full pb-28 lg:pb-16">
+        <div className="max-w-3xl mx-auto text-center">
+          <p className="inline-block font-display tracking-[0.25em] text-xs sm:text-sm text-[#1a1612] bg-[#f1c40f] px-4 py-2 mb-6 sm:mb-8">
+            {label}
+          </p>
 
-          <h2 className="font-editorial text-[2.25rem] md:text-6xl lg:text-7xl text-[#f5efe6] leading-[1.05] mb-8 sm:mb-10 drop-shadow-[0_2px_24px_rgba(0,0,0,0.75)]">
-            {children}
+          <h2 className="font-editorial text-[2.5rem] md:text-6xl lg:text-7xl text-[#f5efe6] leading-[1.05] mb-6 sm:mb-8 drop-shadow-[0_2px_24px_rgba(0,0,0,0.75)]">
+            {title}
           </h2>
 
-          <div className="flex items-center justify-center gap-4">
-            <span className="h-px flex-1 bg-gradient-to-r from-transparent via-[#f1c40f]/40 to-[#f1c40f]/40 max-w-32" />
-            <span className="font-script text-2xl text-[#f1c40f] drop-shadow-[0_1px_6px_rgba(0,0,0,0.7)]">
-              {signature}
-            </span>
-            <span className="h-px flex-1 bg-gradient-to-l from-transparent via-[#f1c40f]/40 to-[#f1c40f]/40 max-w-32" />
-          </div>
+          <ul className="flex flex-col sm:flex-row sm:flex-wrap justify-center gap-x-8 gap-y-3 mb-8 sm:mb-10">
+            {perks.map((perk) => (
+              <li
+                key={perk}
+                className="flex items-center justify-center gap-2.5 text-lg sm:text-xl text-[#f5efe6] drop-shadow-[0_1px_8px_rgba(0,0,0,0.8)]"
+              >
+                <Check className="w-5 h-5 text-[#f1c40f] shrink-0" aria-hidden="true" />
+                {perk}
+              </li>
+            ))}
+          </ul>
+
+          <Link href={href} data-quote="" className="btn-primary group pointer-events-auto">
+            Claim the deal
+            <ArrowUpRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+          </Link>
         </div>
       </div>
     </div>
