@@ -169,12 +169,12 @@ export default function AdminInquiriesPage() {
                           </a>
                         </td>
                         <td className="px-6 py-4 text-sm text-[#6b655e]">
-                          {inq.phone ?? "—"}
+                          {inq.phone ?? "None"}
                         </td>
                         <td className="px-6 py-4 text-sm text-[#6b655e] max-w-[200px] truncate">
                           {inq.product_ids.length > 0
                             ? getProductNames(inq.product_ids)
-                            : "—"}
+                            : "None"}
                         </td>
                         <td className="px-6 py-4 text-sm text-[#6b655e] max-w-[300px] truncate">
                           {inq.message}

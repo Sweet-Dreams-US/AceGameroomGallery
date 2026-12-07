@@ -5,9 +5,9 @@ import { ArrowUpRight, MapPin, Clock, Phone } from "lucide-react"
 import { BRAND_IMAGES } from "@/lib/brand-images"
 
 export const metadata: Metadata = {
-  title: "The Experience — Inside the ACE Showroom",
+  title: "The Experience: Inside the ACE Showroom",
   description:
-    "Walk through the 10,000 sq ft showroom in Fort Wayne. See every brand, lean on every cue, rack on every cloth. Mon–Sat 10–6.",
+    "Walk through the 10,000 sq ft showroom in Fort Wayne. See every brand, lean on every cue, rack on every cloth. Monday to Saturday, 10 to 6.",
 }
 
 const TOUR_STOPS = [
@@ -19,14 +19,14 @@ const TOUR_STOPS = [
     highlights: [
       "Olhausen, Valley, C.L. Bailey, Plank & Hide on display",
       "Cue wall: 200+ McDermott, Lucasi, Predator, Viking",
-      "Cloth color samples — every Simonis and Championship shade",
+      "Cloth color samples for every Simonis and Championship shade",
     ],
   },
   {
     num: "02",
     name: "The Arcade",
     image: BRAND_IMAGES.pinballArcade,
-    body: "Glowing playfields, ringing bells, the satisfying clack of flippers. New Stern and Jersey Jack pinball, classic upright cabinets, multicades, foosball, air hockey. Bring the kids — they'll burn an hour. Bring your spouse — they'll find one they want.",
+    body: "Glowing playfields, ringing bells, the satisfying clack of flippers. New Stern and Jersey Jack pinball, classic upright cabinets, multicades, foosball, air hockey. Bring the kids. Bring your spouse.",
     highlights: [
       "Pinball: 12+ machines on free-play during weekends",
       "Arcade: Multicades + classic restoration units",
@@ -37,7 +37,7 @@ const TOUR_STOPS = [
     num: "03",
     name: "The Pub Room",
     image: BRAND_IMAGES.barFurniture,
-    body: "Hand-rubbed walnut bars from Darafeev. American Heritage pub tables. Holland Bar Stool stools that actually swivel right. Custom configurations possible — bring photos of your basement and we'll spec the build.",
+    body: "Hand-rubbed walnut bars from Darafeev. American Heritage pub tables. Holland Bar Stool stools that actually swivel right. Custom configurations possible. Bring photos of your basement and we'll spec the build.",
     highlights: [
       "Bars: 6+ models on the floor, customizable in maple/oak/walnut",
       "Bar stools: 40+ styles, leather + fabric options",
@@ -48,7 +48,7 @@ const TOUR_STOPS = [
     num: "04",
     name: "The Backyard",
     image: BRAND_IMAGES.outdoorRecreation,
-    body: "Step out back and the Rainbow Play Systems are set up like a real yard — kids can climb. Springfree trampolines, in-ground basketball goals, outdoor cornhole. We install everything we sell.",
+    body: "Step out back and the Rainbow Play Systems are set up like a real yard, and kids can climb. Springfree trampolines, in-ground basketball goals, outdoor cornhole. We install everything we sell.",
     highlights: [
       "Rainbow playsets: 4 configurations on the lot",
       "Springfree trampolines: small / medium / large / oval",
@@ -59,7 +59,7 @@ const TOUR_STOPS = [
     num: "05",
     name: "The Service Bay",
     image: BRAND_IMAGES.cuesDisplay,
-    body: "Around back, our shop. We re-felt 8-12 tables a week, repair pinball, restore arcade machines, replace pool table rubbers. If you bought it from us — or you didn't — we can probably keep it playing.",
+    body: "Around back, our shop. We re-felt 8-12 tables a week, repair pinball, restore arcade machines, replace pool table rubbers. If you bought it from us or somewhere else, we can probably keep it playing.",
     highlights: [
       "Re-felt + rail rubber replacement",
       "Pinball repair (Stern, JJP, Bally classics)",
@@ -77,12 +77,12 @@ const PROMISES = [
   {
     num: "02",
     title: "Honest about the trade-offs",
-    body: "Cheaper isn't always wrong. We'll tell you when a $2,500 table is the right answer for your room — and when it isn't.",
+    body: "Cheaper isn't always wrong. We'll tell you when a $2,500 table is the right answer for your room, and when it isn't.",
   },
   {
     num: "03",
     title: "Free to play",
-    body: "Every table is racked. Every cue is sharp. Pinball is on free-play. Try before you buy — actually.",
+    body: "Every table is racked. Every cue is sharp. Pinball is on free-play. Try before you buy.",
   },
 ]
 
@@ -140,7 +140,7 @@ export default function ExperiencePage() {
           <InfoBand
             icon={Clock}
             label="Hours"
-            value="Mon–Sat · 10AM–6PM"
+            value="Mon to Sat · 10AM to 6PM"
             sub="Sunday Closed"
           />
           <InfoBand

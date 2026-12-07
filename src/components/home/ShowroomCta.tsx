@@ -66,8 +66,8 @@ export function ShowroomCta() {
                 </div>
                 <div>
                   <p className="text-xs eyebrow mb-1">Hours</p>
-                  <p className="text-[#1a1612]">Monday — Saturday</p>
-                  <p className="text-sm text-[#6b655e]">10:00 AM — 6:00 PM · Sunday Closed</p>
+                  <p className="text-[#1a1612]">Monday to Saturday</p>
+                  <p className="text-sm text-[#6b655e]">10:00 AM to 6:00 PM · Sunday Closed</p>
                 </div>
               </div>
 

@@ -9,7 +9,7 @@ const REASONS = [
     icon: Users,
     title: "Good people. Good throws.",
     body:
-      "Every player who shows up wants the same thing — a fair match, a cold drink, and a room that isn't a tavern. That's what we build.",
+      "Every player who shows up wants the same thing: a fair match, a cold drink, and a room that isn't a tavern. That's what we build.",
   },
   {
     icon: Award,
@@ -48,7 +48,7 @@ export default function DartLeagueClient() {
             transition={{ duration: 0.8, ease: [0.23, 1, 0.32, 1] }}
             className="max-w-4xl"
           >
-            <p className="section-number mb-6">/ 001 — DART LEAGUE</p>
+            <p className="section-number mb-6">/ 001 · DART LEAGUE</p>
             <h1 className="hero-headline text-[#1a1612] mb-8">
               Throw with
               <br />
@@ -68,7 +68,7 @@ export default function DartLeagueClient() {
         <div className="max-w-[1200px] mx-auto px-6 lg:px-10">
           <div className="mb-16 lg:mb-20 grid grid-cols-12 gap-6">
             <div className="col-span-12 lg:col-span-7">
-              <p className="section-number mb-4">/ 002 — SCHEDULE</p>
+              <p className="section-number mb-4">/ 002 · SCHEDULE</p>
               <h2 className="font-playfair text-4xl lg:text-6xl font-bold text-[#1a1612] leading-[1.05]">
                 The next season
                 <br />
@@ -104,7 +104,7 @@ export default function DartLeagueClient() {
                 <p className="text-base lg:text-lg text-[#6b655e] font-light leading-relaxed mb-8 max-w-xl">
                   We&apos;re finalizing board assignments, night-of-week, and
                   handicap divisions. Drop your info below and we&apos;ll email
-                  you first — before the public calendar goes out.
+                  you first, before the public calendar goes out.
                 </p>
 
                 <div className="flex flex-col sm:flex-row items-start gap-4">
@@ -127,7 +127,7 @@ export default function DartLeagueClient() {
         <div className="max-w-[1600px] mx-auto px-6 lg:px-10">
           <div className="mb-16 lg:mb-20 grid grid-cols-12 gap-6">
             <div className="col-span-12 lg:col-span-7">
-              <p className="section-number mb-4">/ 003 — WHY JOIN</p>
+              <p className="section-number mb-4">/ 003 · WHY JOIN</p>
               <h2 className="font-playfair text-4xl lg:text-6xl font-bold text-[#1a1612] leading-[1.05]">
                 Three reasons
                 <br />

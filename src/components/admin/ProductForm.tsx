@@ -412,7 +412,7 @@ export function ProductForm({ mode, initial }: Props) {
                 className="w-full px-4 py-3 bg-white border border-[#1a1612]/15 text-[#1a1612] placeholder-[#a8a198] focus:border-[#d4a843] focus:ring-1 focus:ring-[#d4a843] focus:outline-none transition-colors"
               />
               <p className="text-xs text-[#a8a198] mt-2">
-                Use a full https URL. Demo only — no upload.
+                Use a full https URL. Demo only, no upload.
               </p>
             </div>
             <div className="relative w-full h-[150px] bg-[#faf8f3] border border-[#1a1612]/8 overflow-hidden">

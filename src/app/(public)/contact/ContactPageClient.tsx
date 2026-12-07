@@ -55,7 +55,7 @@ export default function ContactPageClient() {
         .split("-")
         .map((w) => w.charAt(0).toUpperCase() + w.slice(1))
         .join(" ")
-      setMessage(`I'm interested in the ${readable} — please tell me more.`)
+      setMessage(`I'm interested in the ${readable}. Please tell me more.`)
     }
 
     // Pre-fill from showcase pages: ?interest=Billiards&about=Cues
@@ -125,14 +125,14 @@ export default function ContactPageClient() {
             transition={{ duration: 0.8, ease: [0.23, 1, 0.32, 1] }}
             className="max-w-4xl"
           >
-            <p className="section-number mb-6">/ 001 — CONTACT</p>
+            <p className="section-number mb-6">/ 001 · CONTACT</p>
             <h1 className="hero-headline text-[#1a1612] mb-8">
               Let&apos;s build<br />
               <span className="gold-gradient-text italic">your room.</span>
             </h1>
             <p className="text-lg lg:text-xl text-[#6b655e] font-light leading-relaxed max-w-2xl">
               Every room starts with a conversation. Walk into the showroom, pick up
-              the phone, or leave a note below — one business day is all it takes
+              the phone, or leave a note below. One business day is all it takes
               for a real answer from a real person.
             </p>
           </motion.div>
@@ -282,7 +282,7 @@ export default function ContactPageClient() {
                           if (errors.message) setErrors((p) => ({ ...p, message: undefined }))
                         }}
                         rows={6}
-                        placeholder="Tell us about the room, the budget, the timeline — or just say hi."
+                        placeholder="Tell us about the room, the budget, the timeline, or just say hi."
                         className={`${inputClass(!!errors.message)} resize-y`}
                       />
                     </FieldWrap>

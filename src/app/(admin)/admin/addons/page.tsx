@@ -162,7 +162,7 @@ export default function AdminAddonsPage() {
             )}
           </h1>
           <p className="text-[#6b655e] mt-2">
-            Upsells attached to products at checkout — felt, install, cues,
+            Upsells attached to products at checkout: felt, install, cues,
             warranties.
           </p>
         </div>

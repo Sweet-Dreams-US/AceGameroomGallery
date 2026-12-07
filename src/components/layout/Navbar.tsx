@@ -6,6 +6,7 @@ import { Menu } from "lucide-react"
 import { MobileMenu } from "./MobileMenu"
 import { AceLogo } from "@/components/brand/AceLogo"
 import { CartButton } from "@/components/commerce/CartButton"
+import { RailProgress } from "./RailProgress"
 
 const NAV_LINKS = [
   { label: "Collection", href: "/collection" },
@@ -75,7 +76,7 @@ export function Navbar() {
             <Link
               href="/"
               className="group flex items-center z-10 transition-transform duration-500 hover:scale-[1.03]"
-              aria-label="Ace Game Room Gallery — Home"
+              aria-label="Ace Game Room Gallery home"
             >
               <AceLogo variant="mark" size="md" showTagline={false} />
             </Link>
@@ -120,6 +121,7 @@ export function Navbar() {
             </div>
           </div>
         </div>
+        <RailProgress />
       </header>
 
       <MobileMenu

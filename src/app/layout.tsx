@@ -60,13 +60,30 @@ const dmSerif = DM_Serif_Display({
   style: ["normal", "italic"],
 })
 
+// Where the site is served. GitHub Pages today; set NEXT_PUBLIC_SITE_URL to
+// https://www.acegameroom.com when the domain moves over.
+const SITE_URL = (
+  process.env.NEXT_PUBLIC_SITE_URL ??
+  (process.env.NODE_ENV === "production"
+    ? "https://sweet-dreams-us.github.io/AceGameroomGallery"
+    : "http://localhost:3000")
+).replace(/\/$/, "")
+
+const OG_IMAGE = {
+  url: `${SITE_URL}/og-image.jpg`,
+  width: 1200,
+  height: 630,
+  alt: "ACE Game Room Gallery showroom in Fort Wayne",
+}
+
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: {
-    default: "Ace Game Room Gallery — Fort Wayne's Premier Showroom",
+    default: "Ace Game Room Gallery | Fort Wayne's Premier Showroom",
     template: "%s | Ace Game Room Gallery",
   },
   description:
-    "A pool table isn't furniture. It's the heart of a home. Fort Wayne's most curated game room showroom since 1992. Olhausen, Valley, Rainbow Play Systems, Darafeev, and more — premium brands, guaranteed lowest prices.",
+    "A pool table isn't furniture. It's the heart of a home. Fort Wayne's most curated game room showroom since 1992. Olhausen, Valley, Rainbow Play Systems, Darafeev, and more. Premium brands, guaranteed lowest prices.",
   keywords: [
     "pool tables Fort Wayne",
     "game room",
@@ -83,9 +100,16 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     siteName: "Ace Game Room Gallery",
-    title: "Ace Game Room Gallery — Fort Wayne's Premier Showroom",
+    title: "Ace Game Room Gallery | Fort Wayne's Premier Showroom",
     description:
       "A pool table isn't furniture. It's the heart of a home. Fort Wayne's most curated game room showroom since 1992.",
+    url: SITE_URL,
+    images: [OG_IMAGE],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Ace Game Room Gallery | Fort Wayne's Premier Showroom",
+    images: [OG_IMAGE.url],
   },
 }
 

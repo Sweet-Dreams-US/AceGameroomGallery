@@ -194,7 +194,7 @@ export function ProductPurchasePanel({ product }: ProductPurchasePanelProps) {
         {product.requiresInstall && (
           <p className="mt-3 text-[11px] text-[#6b655e] flex items-start gap-1.5">
             <AlertCircle className="w-3 h-3 text-[#b8933a] mt-0.5 flex-shrink-0" />
-            Slate item — professional install required. Add it below or we&apos;ll
+            Slate item. Professional install required. Add it below or we&apos;ll
             include it on the quote.
           </p>
         )}

@@ -170,25 +170,25 @@ export default function AdminDashboardPage() {
   const statCards = [
     {
       label: "Total Revenue",
-      value: loaded ? formatPrice(stats.revenue) : "—",
+      value: loaded ? formatPrice(stats.revenue) : "None",
       icon: DollarSign,
       hint: "Paid + fulfilled",
     },
     {
       label: "Orders This Month",
-      value: loaded ? String(stats.monthlyOrders) : "—",
+      value: loaded ? String(stats.monthlyOrders) : "None",
       icon: Receipt,
       hint: "All statuses",
     },
     {
       label: "Avg Order Value",
-      value: loaded ? formatPrice(stats.aov) : "—",
+      value: loaded ? formatPrice(stats.aov) : "None",
       icon: TrendingUp,
       hint: "Across paid orders",
     },
     {
       label: "Inquiries",
-      value: loaded ? String(stats.inquiries) : "—",
+      value: loaded ? String(stats.inquiries) : "None",
       icon: Inbox,
       hint: "Quote requests",
     },

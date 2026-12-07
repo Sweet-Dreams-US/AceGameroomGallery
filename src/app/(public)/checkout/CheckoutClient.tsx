@@ -37,7 +37,7 @@ const FULFILLMENT_OPTIONS: {
   {
     value: "pickup",
     label: "Showroom Pickup",
-    blurb: "Free — Always",
+    blurb: "Always free",
     detail: "Pick up at 2525 W Jefferson Blvd, Fort Wayne, IN. Ready in 1-3 business days.",
     icon: Store,
   },
@@ -549,7 +549,7 @@ export function CheckoutClient() {
                     </span>
                   </div>
                   <p className="text-sm text-[#6b655e] mb-6">
-                    Final step. Card details handled by our payment processor —
+                    Final step. Card details handled by our payment processor.
                     we never see them.
                   </p>
 
@@ -559,7 +559,7 @@ export function CheckoutClient() {
                       <CreditCard className="w-5 h-5 text-[#b8933a] flex-shrink-0 mt-0.5" />
                       <div className="text-sm">
                         <p className="font-medium text-[#1a1612] mb-1">
-                          Demo mode — no real charge
+                          Demo mode, no real charge
                         </p>
                         <p className="text-[#6b655e] text-xs leading-relaxed">
                           In production, clicking Place Order routes to{" "}
@@ -621,7 +621,7 @@ export function CheckoutClient() {
                     className="btn-primary group flex-1 justify-center"
                   >
                     <Lock className="w-4 h-4" />
-                    Place Order — {formatPrice(total)}
+                    Place Order · {formatPrice(total)}
                   </button>
                 </div>
               </motion.section>

@@ -27,7 +27,7 @@ const CONTENT_BLOCKS: ContentBlock[] = [
   },
   {
     key: "about_story",
-    label: "About — Our Story",
+    label: "About: Our Story",
     description:
       "The headline paragraph on the About page about ACE's origin.",
     rows: 6,
@@ -40,20 +40,20 @@ const CONTENT_BLOCKS: ContentBlock[] = [
   },
   {
     key: "services_billiard",
-    label: "Services — Billiard",
+    label: "Services: Billiard",
     description:
       "Description of billiard services (tear-down, moving, recovering).",
     rows: 4,
   },
   {
     key: "services_pinball",
-    label: "Services — Pinball",
+    label: "Services: Pinball",
     description: "Description of pinball machine maintenance & repair.",
     rows: 4,
   },
   {
     key: "services_playset",
-    label: "Services — Playset",
+    label: "Services: Playset",
     description: "Description of Rainbow Play Systems installation.",
     rows: 4,
   },
@@ -82,7 +82,7 @@ const DEFAULT_CONTENT: Record<string, string> = {
   services_playset:
     "Installation and maintenance for Rainbow Play Systems residential and commercial playsets.",
   showroom_cta:
-    "Walk in. See it. Feel the weight of the slate. Our 10,000 sq ft showroom is open Mon–Sat.",
+    "Walk in. See it. Feel the weight of the slate. Our 10,000 sq ft showroom is open Monday to Saturday.",
 }
 
 export default function AdminContentPage() {

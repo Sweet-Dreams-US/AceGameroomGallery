@@ -168,9 +168,9 @@ export function Footer() {
             <div className="flex items-start gap-3">
               <Clock className="w-5 h-5 mt-0.5 text-[#d4a843] flex-shrink-0" />
               <div>
-                <div className="font-medium text-[#1a1612]">Monday — Saturday</div>
-                <div className="text-sm text-[#6b655e]">10:00 AM — 6:00 PM</div>
-                <div className="text-xs text-[#a8a198] mt-1">Sunday — Closed</div>
+                <div className="font-medium text-[#1a1612]">Monday to Saturday</div>
+                <div className="text-sm text-[#6b655e]">10:00 AM to 6:00 PM</div>
+                <div className="text-xs text-[#a8a198] mt-1">Sunday: Closed</div>
               </div>
             </div>
           </div>

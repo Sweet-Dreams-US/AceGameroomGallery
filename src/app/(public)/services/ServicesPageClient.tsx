@@ -24,7 +24,7 @@ const SERVICES: Service[] = [
     title: "Billiard Services",
     tagline: "The 800-pound piece in your room deserves an expert.",
     blurb:
-      "A pool table is three slate pieces, a rail system, and a precision cloth — assembled wrong, it's a beautiful disappointment. We tear down, move, re-level, and recover every table like it's going into our own basement.",
+      "A pool table is three slate pieces, a rail system, and a precision cloth. Assembled wrong, it never plays right. We tear down, move, re-level, and recover every table like it's going into our own basement.",
     includes: [
       "Full teardown and professional moves (local & long-distance)",
       "New table setup & leveling on slate",
@@ -41,7 +41,7 @@ const SERVICES: Service[] = [
     title: "Pinball Services",
     tagline: "Keep the flipper solenoids firing.",
     blurb:
-      "Pinball machines are a thousand moving parts that all need to behave at once. Our team grew up fixing them — when a flipper drags or a display flickers, we find the fault and stock the part.",
+      "Pinball machines are a thousand moving parts that all need to behave at once. Our team grew up fixing them. When a flipper drags or a display flickers, we find the fault and stock the part.",
     includes: [
       "Routine maintenance and playfield cleaning",
       "Flipper rebuild kits and coil replacement",
@@ -58,7 +58,7 @@ const SERVICES: Service[] = [
     title: "Playset Services",
     tagline: "Built in cedar. Built to outlast childhood.",
     blurb:
-      "We're Fort Wayne's authorized dealer for Rainbow Play Systems — residential and commercial. Our crew installs, inspects, and re-anchors the structures that take five years of cannonball landings.",
+      "We're Fort Wayne's authorized dealer for Rainbow Play Systems, residential and commercial. Our crew installs, inspects, and re-anchors the structures that take five years of cannonball landings.",
     includes: [
       "New Rainbow Play Systems installations (residential)",
       "Commercial playset installations for schools & daycares",
@@ -74,7 +74,7 @@ const WE_DONT = [
   {
     title: "Repair damaged slate or cabinet wood",
     body:
-      "If the slate is cracked or the cabinet is structurally damaged, it needs a cabinet shop — we won't pretend otherwise.",
+      "If the slate is cracked or the cabinet is structurally damaged, it needs a cabinet shop, and we won't pretend otherwise.",
   },
   {
     title: "Service brands we don't carry",
@@ -89,7 +89,7 @@ const WE_DONT = [
   {
     title: "Rush jobs without a site visit",
     body:
-      "Every space is different. We quote after we see the basement, not from a phone call — it saves everyone the surprise.",
+      "Every space is different. We quote after we see the basement, not from a phone call. It saves everyone the surprise.",
   },
 ]
 
@@ -117,7 +117,7 @@ export default function ServicesPageClient() {
             transition={{ duration: 0.8, ease: [0.23, 1, 0.32, 1] }}
             className="max-w-4xl"
           >
-            <p className="section-number mb-6">/ 001 — SERVICES</p>
+            <p className="section-number mb-6">/ 001 · SERVICES</p>
             <h1 className="hero-headline text-[#1a1612] mb-8">
               We don&apos;t just sell it.
               <br />
@@ -129,7 +129,7 @@ export default function ServicesPageClient() {
             </h1>
             <p className="text-lg lg:text-xl text-[#6b655e] font-light leading-relaxed max-w-2xl">
               A table worth buying is worth installing correctly. Our service
-              team is the same crew that&apos;s been doing it since 1992 — no
+              team is the same crew that&apos;s been doing it since 1992, no
               subcontractors, no franchise labor, no guesswork.
             </p>
           </motion.div>
@@ -141,7 +141,7 @@ export default function ServicesPageClient() {
         <div className="max-w-[1600px] mx-auto px-6 lg:px-10">
           <div className="mb-16 lg:mb-20 grid grid-cols-12 gap-6">
             <div className="col-span-12 lg:col-span-7">
-              <p className="section-number mb-4">/ 002 — WHAT WE DO</p>
+              <p className="section-number mb-4">/ 002 · WHAT WE DO</p>
               <h2 className="font-playfair text-4xl lg:text-6xl font-bold text-[#1a1612] leading-[1.05]">
                 Three services,
                 <br />
@@ -151,7 +151,7 @@ export default function ServicesPageClient() {
             <div className="col-span-12 lg:col-span-4 lg:col-start-9 flex items-end">
               <p className="text-[#6b655e] leading-relaxed">
                 Click each service to see everything included. No packages,
-                no upsells — just the work, done right.
+                no upsells, just the work, done right.
               </p>
             </div>
           </div>
@@ -181,7 +181,7 @@ export default function ServicesPageClient() {
         <div className="max-w-[1600px] mx-auto px-6 lg:px-10">
           <div className="mb-16 lg:mb-20 grid grid-cols-12 gap-6">
             <div className="col-span-12 lg:col-span-7">
-              <p className="section-number mb-4">/ 003 — HONESTY</p>
+              <p className="section-number mb-4">/ 003 · HONESTY</p>
               <h2 className="font-playfair text-4xl lg:text-6xl font-bold text-[#1a1612] leading-[1.05]">
                 And what we
                 <br />
@@ -245,7 +245,7 @@ export default function ServicesPageClient() {
             </h2>
             <p className="text-lg lg:text-xl text-[#6b655e] font-light max-w-2xl mx-auto leading-relaxed mb-12">
               Most service calls start with a short conversation and a couple of
-              photos. Tell us what&apos;s going on — we&apos;ll tell you honestly
+              photos. Tell us what&apos;s going on and we&apos;ll tell you honestly
               whether it&apos;s an us-job.
             </p>
 

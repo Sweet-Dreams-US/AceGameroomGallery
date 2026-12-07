@@ -23,8 +23,8 @@ const CHAPTERS: Chapter[] = [
     year: "1992",
     title: "A route. A truck. A handshake.",
     body: [
-      "Ace Game Room Gallery opened in 1992 as a coin-operated amusement supplier — pool tables, jukeboxes, pinball machines, and arcade cabinets placed in taverns, clubs, and restaurants across northeast Indiana.",
-      "There was no showroom. No catalog. Just Bret Almashie, a box truck, and the understanding that the machine in the corner of a bar needs to work on a Saturday night — every Saturday night.",
+      "Ace Game Room Gallery opened in 1992 as a coin-operated amusement supplier: pool tables, jukeboxes, pinball machines, and arcade cabinets placed in taverns, clubs, and restaurants across northeast Indiana.",
+      "There was no showroom. No catalog. Just Bret Almashie, a box truck, and the understanding that the machine in the corner of a bar needs to work on a Saturday night, every Saturday night.",
     ],
     image:
       "https://images.unsplash.com/photo-1511882150382-421056c89033?w=1200&h=1400&fit=crop&q=85",
@@ -36,7 +36,7 @@ const CHAPTERS: Chapter[] = [
     year: "1994",
     title: "The first showroom opens.",
     body: [
-      "By 1994 the question had shifted. Locals who saw a Valley table in their favorite bar wanted one in their basement. Friends were asking where to buy. The answer wasn't out there — so we built it.",
+      "By 1994 the question had shifted. Locals who saw a Valley table in their favorite bar wanted one in their basement. Friends were asking where to buy. The answer wasn't out there, so we built it.",
       "The retail showroom opened with pool tables, bar stools, shuffleboards, and dartboards sold directly to homeowners. Same buying eye. Same delivery trucks. New customer.",
     ],
     image:
@@ -49,7 +49,7 @@ const CHAPTERS: Chapter[] = [
     year: "2000s",
     title: "#1 in northeast Indiana.",
     body: [
-      "Through the 2000s, ACE became the largest pool-table retailer in northeast Indiana — not by cutting prices, but by refusing to sell what we wouldn't install in our own homes.",
+      "Through the 2000s, ACE became the largest pool-table retailer in northeast Indiana, not by cutting prices, but by refusing to sell what we wouldn't install in our own homes.",
       "Olhausen. Valley. Simonis. Rainbow Play Systems. Darafeev. Springfree. The brands changed, grew, and multiplied, but the filter stayed the same: craftsmanship first, margin second.",
     ],
     image:
@@ -62,7 +62,7 @@ const CHAPTERS: Chapter[] = [
     year: "Today",
     title: "32 years. 27 brands. One promise.",
     body: [
-      "Today the showroom spans 10,000 square feet — the only dedicated game room gallery of its kind in the region. 27 premium brands. Lifetime warranties on every slate table. Free delivery and installation in a 100-mile radius.",
+      "Today the showroom spans 10,000 square feet, the only dedicated game room gallery of its kind in the region. 27 premium brands. Lifetime warranties on every slate table. Free delivery and installation in a 100-mile radius.",
       "We still answer the phone on the first ring. We still deliver on Saturdays. And the truck, give or take a few generations, is still the same.",
     ],
     image:
@@ -93,14 +93,14 @@ export default function AboutPageClient() {
             transition={{ duration: 0.8, ease: [0.23, 1, 0.32, 1] }}
             className="max-w-4xl"
           >
-            <p className="section-number mb-6">/ 001 — OUR STORY</p>
+            <p className="section-number mb-6">/ 001 · OUR STORY</p>
             <h1 className="hero-headline text-[#1a1612] mb-8">
               Since{" "}
               <span className="gold-gradient-text italic">1992.</span>
             </h1>
             <p className="text-lg lg:text-xl text-[#6b655e] font-light leading-relaxed max-w-2xl">
               Four chapters, one philosophy, and a showroom Fort Wayne built
-              with us — one pool table, one playset, one family at a time.
+              with us, one pool table, one playset, one family at a time.
             </p>
           </motion.div>
         </div>
@@ -204,7 +204,7 @@ export default function AboutPageClient() {
         <div className="max-w-[1600px] mx-auto px-6 lg:px-10">
           <div className="mb-16 lg:mb-20 grid grid-cols-12 gap-6">
             <div className="col-span-12 lg:col-span-7">
-              <p className="section-number mb-4">/ 005 — BY THE NUMBERS</p>
+              <p className="section-number mb-4">/ 005 · BY THE NUMBERS</p>
               <h2 className="font-playfair text-4xl lg:text-6xl font-bold text-[#1a1612] leading-[1.05]">
                 Thirty-two years
                 <br />
@@ -249,7 +249,7 @@ export default function AboutPageClient() {
             </h2>
             <p className="text-lg lg:text-xl text-[#6b655e] font-light max-w-2xl mx-auto leading-relaxed mb-12">
               Thirty minutes in the showroom tells you more than a hundred
-              photos. Walk in — bring the kids, bring the measurements, bring the
+              photos. Walk in. Bring the kids, bring the measurements, bring the
               questions.
             </p>
 

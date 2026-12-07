@@ -26,7 +26,7 @@ export const MOCK_ADDONS: ProductAddon[] = [
   {
     id: "addon-felt-color",
     name: "Premium Color Choice",
-    description: "Choose any in-stock cloth color — burgundy, navy, charcoal, classic green.",
+    description: "Choose any in-stock cloth color: burgundy, navy, charcoal, classic green.",
     price: 9900,
     group: "cloth",
     appliesTo: ["billiards"],
