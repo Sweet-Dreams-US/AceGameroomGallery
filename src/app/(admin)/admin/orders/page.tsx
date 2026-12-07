@@ -99,7 +99,7 @@ export default function AdminOrdersPage() {
   }
 
   const itemSummary = (order: Order) => {
-    if (order.items.length === 0) return "—"
+    if (order.items.length === 0) return "None"
     const first = order.items[0]
     const totalAddons = order.items.reduce((s, i) => s + i.addons.length, 0)
     const restCount =

@@ -3,7 +3,7 @@ import { CheckoutClient } from "./CheckoutClient"
 
 export const metadata: Metadata = {
   title: "Checkout",
-  description: "Complete your order — pickup, local delivery, or shipping nationwide.",
+  description: "Complete your order: pickup, local delivery, or shipping nationwide.",
 }
 
 export default function CheckoutPage() {

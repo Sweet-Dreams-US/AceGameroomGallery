@@ -11,7 +11,7 @@ const EVENTS = [
     time: "6:00 PM",
     location: "469 Sports",
     description:
-      "Food provided. Awards ceremony followed by an open bracket tournament. Bring your cue and your best form — banquet play is always louder than league night.",
+      "Food provided. Awards ceremony followed by an open bracket tournament. Bring your cue and your best form. Banquet play is always louder than league night.",
     tag: "BANQUET",
   },
 ]
@@ -33,7 +33,7 @@ const REASONS = [
     icon: Flame,
     title: "You get better. Fast.",
     body:
-      "Nothing tightens your stroke like playing the same four or five sharks week after week. Skill level doesn't matter — showing up does.",
+      "Nothing tightens your stroke like playing the same four or five sharks week after week. Skill level doesn't matter. Showing up does.",
   },
 ]
 
@@ -60,14 +60,14 @@ export default function PoolLeagueClient() {
             transition={{ duration: 0.8, ease: [0.23, 1, 0.32, 1] }}
             className="max-w-4xl"
           >
-            <p className="section-number mb-6">/ 001 — POOL LEAGUE</p>
+            <p className="section-number mb-6">/ 001 · POOL LEAGUE</p>
             <h1 className="hero-headline text-[#1a1612] mb-8">
               Join the
               <br />
               <span className="gold-gradient-text italic">league.</span>
             </h1>
             <p className="text-lg lg:text-xl text-[#6b655e] font-light leading-relaxed max-w-2xl">
-              Our pool league is the heartbeat of the showroom — a community of
+              Our pool league is the center of the showroom, a community of
               Fort Wayne players who rack, break, and rib each other every
               week. Handicapped, welcoming, and occasionally competitive.
             </p>
@@ -80,7 +80,7 @@ export default function PoolLeagueClient() {
         <div className="max-w-[1600px] mx-auto px-6 lg:px-10">
           <div className="mb-16 lg:mb-20 grid grid-cols-12 gap-6">
             <div className="col-span-12 lg:col-span-7">
-              <p className="section-number mb-4">/ 002 — UPCOMING</p>
+              <p className="section-number mb-4">/ 002 · UPCOMING</p>
               <h2 className="font-playfair text-4xl lg:text-6xl font-bold text-[#1a1612] leading-[1.05]">
                 What&apos;s next
                 <br />
@@ -146,7 +146,7 @@ export default function PoolLeagueClient() {
         <div className="max-w-[1600px] mx-auto px-6 lg:px-10">
           <div className="mb-16 lg:mb-20 grid grid-cols-12 gap-6">
             <div className="col-span-12 lg:col-span-7">
-              <p className="section-number mb-4">/ 003 — WHY JOIN</p>
+              <p className="section-number mb-4">/ 003 · WHY JOIN</p>
               <h2 className="font-playfair text-4xl lg:text-6xl font-bold text-[#1a1612] leading-[1.05]">
                 Three reasons
                 <br />

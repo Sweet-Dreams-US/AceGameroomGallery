@@ -59,7 +59,7 @@ export default function AdminProductsPage() {
   }
 
   const categoryName = (id: string) =>
-    ADMIN_MOCK_CATEGORIES.find((c) => c.id === id)?.name || "—"
+    ADMIN_MOCK_CATEGORIES.find((c) => c.id === id)?.name || "None"
 
   return (
     <div className="max-w-[1400px]">
@@ -182,7 +182,7 @@ export default function AdminProductsPage() {
                         {categoryName(p.category_id)}
                       </td>
                       <td className="px-6 py-3 text-sm text-[#6b655e]">
-                        {p.brand?.name || "—"}
+                        {p.brand?.name || "None"}
                       </td>
                       <td className="px-6 py-3">
                         <span

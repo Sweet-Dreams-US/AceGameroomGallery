@@ -17,7 +17,7 @@ const FAQS: FAQ[] = [
     category: "Services",
     question: "Does Ace Game Room do services on pool tables?",
     answer:
-      "Yes. We handle teardown, moving, setup, re-felting (cloth replacement), pocket replacement, and rail rubber replacement. The one thing we don't do: repair damaged slate or cabinet wood — that's a cabinet-shop job, and we won't pretend otherwise.",
+      "Yes. We handle teardown, moving, setup, re-felting (cloth replacement), pocket replacement, and rail rubber replacement. The one thing we don't do: repair damaged slate or cabinet wood. That's a cabinet shop job, and we won't pretend otherwise.",
   },
   {
     category: "Products",
@@ -29,19 +29,19 @@ const FAQS: FAQ[] = [
     category: "Financing",
     question: "Do you offer financing?",
     answer:
-      "Yes — through Wells Fargo. Monthly payment plans are available on most purchases. Walk into the showroom or ask when you call and we'll walk you through the options that fit the budget.",
+      "Yes, through Wells Fargo. Monthly payment plans are available on most purchases. Walk into the showroom or ask when you call and we'll walk you through the options that fit the budget.",
   },
   {
     category: "Delivery",
     question: "Do you deliver and install?",
     answer:
-      "Yes. Free delivery and professional installation on qualifying purchases within our local radius. Our installers are the same crew that's been doing it for decades — no third-party contractors.",
+      "Yes. Free delivery and professional installation on qualifying purchases within our local radius. Our installers are the same crew that's been doing it for decades, no third-party contractors.",
   },
   {
     category: "Delivery",
     question: "Do you do service calls outside Fort Wayne?",
     answer:
-      "Regularly. We deliver and service pool tables, pinball machines, and playsets across northeast Indiana, northwest Ohio, and southern Michigan. Anything over 100 miles — call us and we'll work out the logistics.",
+      "Regularly. We deliver and service pool tables, pinball machines, and playsets across northeast Indiana, northwest Ohio, and southern Michigan. Anything over 100 miles, call us and we'll work out the logistics.",
   },
   {
     category: "Visit",
@@ -59,25 +59,25 @@ const FAQS: FAQ[] = [
     category: "Installation",
     question: "How long does a pool table installation take?",
     answer:
-      "A standard new-table install runs 2–3 hours on-site. That covers unboxing, frame assembly, slate setting and leveling, cushion rails, pocket installation, and cloth stretching. We don't leave until every pocket drops and every ball rolls true.",
+      "A standard new-table install runs 2 to 3 hours on-site. That covers unboxing, frame assembly, slate setting and leveling, cushion rails, pocket installation, and cloth stretching. We don't leave until every pocket drops and every ball rolls true.",
   },
   {
     category: "Installation",
     question: "What size pool table fits my room?",
     answer:
-      "The rule of thumb: five feet of clearance on all sides of the table for full cue strokes. A 7-foot table needs a room at least 13' × 16'; an 8-foot needs 14' × 17'; a 9-foot tournament table needs 15' × 19'. Measure your space, then contact us — we'll confirm the right size.",
+      "The rule of thumb: five feet of clearance on all sides of the table for full cue strokes. A 7-foot table needs a room at least 13' × 16'; an 8-foot needs 14' × 17'; a 9-foot tournament table needs 15' × 19'. Measure your space, then contact us and we'll confirm the right size.",
   },
   {
     category: "Buying",
     question: "Do you buy used pool tables?",
     answer:
-      "We occasionally accept trade-ins toward the purchase of a new table. We don't buy outright as a general rule. Contact us with photos, the brand, and the dimensions — we'll tell you honestly whether it makes sense.",
+      "We occasionally accept trade-ins toward the purchase of a new table. We don't buy outright as a general rule. Contact us with photos, the brand, and the dimensions and we'll tell you honestly whether it makes sense.",
   },
   {
     category: "Products",
     question: "Do you carry cloth other than Simonis?",
     answer:
-      "Yes. Simonis 860 is the tournament standard, but we also carry Championship Invitational, Tour Edition, and ArtScape custom cloth. Every cloth has a different weight, nap, and speed — stop in and we'll let you feel them.",
+      "Yes. Simonis 860 is the tournament standard, but we also carry Championship Invitational, Tour Edition, and ArtScape custom cloth. Every cloth has a different weight, nap, and speed. Stop in and we'll let you feel them.",
   },
   {
     category: "Warranty",
@@ -128,7 +128,7 @@ export default function FAQPageClient() {
             transition={{ duration: 0.8, ease: [0.23, 1, 0.32, 1] }}
             className="max-w-4xl"
           >
-            <p className="section-number mb-6">/ 001 — FAQ</p>
+            <p className="section-number mb-6">/ 001 · FAQ</p>
             <h1 className="hero-headline text-[#1a1612] mb-8">
               Questions.
               <br />
@@ -202,7 +202,7 @@ export default function FAQPageClient() {
                     Nothing matched.
                   </p>
                   <p className="text-[#6b655e] text-sm mb-8">
-                    Try a different keyword — or just call us.
+                    Try a different keyword, or just call us.
                   </p>
                   <a href="tel:+12604323443" className="btn-ghost">
                     (260) 432-3443

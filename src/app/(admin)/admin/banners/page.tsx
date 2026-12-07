@@ -233,7 +233,7 @@ export default function AdminBannersPage() {
                     </span>
                   </div>
                   <div className="text-xs text-[#6b655e] mt-1 truncate">
-                    {banner.subtitle || "—"} &middot; Order:{" "}
+                    {banner.subtitle || "None"} &middot; Order:{" "}
                     {banner.sort_order}
                   </div>
                 </div>

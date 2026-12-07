@@ -343,13 +343,13 @@ export default function AdminInventoryPage() {
                         </div>
                       </td>
                       <td className="px-4 py-3 text-sm text-[#6b655e]">
-                        {product.brandName || "—"}
+                        {product.brandName || "None"}
                       </td>
                       <td className="px-4 py-3 text-sm text-[#6b655e] capitalize">
                         {product.categorySlug}
                       </td>
                       <td className="px-4 py-3 text-xs text-[#6b655e] font-mono">
-                        {product.sku || "—"}
+                        {product.sku || "None"}
                       </td>
 
                       {/* Stock cell — inline editable */}
@@ -394,7 +394,7 @@ export default function AdminInventoryPage() {
                                 strokeWidth={1.5}
                               />
                             )}
-                            {stock !== undefined ? stock : "—"}
+                            {stock !== undefined ? stock : "None"}
                           </span>
                         )}
                       </td>

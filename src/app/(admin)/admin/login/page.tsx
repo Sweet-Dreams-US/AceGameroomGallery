@@ -98,7 +98,7 @@ export default function AdminLoginPage() {
 
           <div className="mt-8 flex items-center gap-2 justify-center text-xs text-[#a8a198]">
             <Lock className="w-3 h-3" strokeWidth={1.5} />
-            <span>Demo admin — any credentials will work.</span>
+            <span>Demo admin. Any credentials will work.</span>
           </div>
         </div>
 

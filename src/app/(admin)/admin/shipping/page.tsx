@@ -348,7 +348,7 @@ function DeliveryTab({
 
         {tiers.length === 0 ? (
           <p className="text-sm text-[#a8a198] italic">
-            No distance tiers — flat rate applies everywhere.
+            No distance tiers. Flat rate applies everywhere.
           </p>
         ) : (
           <div className="space-y-2.5">
@@ -510,7 +510,7 @@ function ProcessorTab({
 
   const handleTestConnection = () => {
     setTestStatus(
-      `Demo mode — would call ${processor} API in production. Key prefix: ${(stripeKey || squareApp).slice(0, 8) || "(empty)"}…`,
+      `Demo mode. Would call ${processor} API in production. Key prefix: ${(stripeKey || squareApp).slice(0, 8) || "(empty)"}…`,
     )
     setTimeout(() => setTestStatus(null), 4000)
   }
@@ -567,7 +567,7 @@ function ProcessorTab({
             <div className="flex items-start gap-1.5 mt-2 text-xs text-[#a8a198]">
               <AlertCircle className="w-3 h-3 mt-0.5 flex-shrink-0" />
               <span>
-                Secret key lives on backend — never expose it to a static site.
+                Secret key lives on the backend. Never expose it to a static site.
               </span>
             </div>
           </div>
@@ -612,7 +612,7 @@ function ProcessorTab({
               className="w-full px-4 py-3 bg-white border border-[#1a1612]/15 text-[#1a1612] placeholder-[#a8a198] focus:border-[#d4a843] focus:ring-1 focus:ring-[#d4a843] focus:outline-none transition-colors font-mono text-sm"
             />
             <p className="text-xs text-[#a8a198] mt-2">
-              The location to associate orders with — ACE Fort Wayne.
+              The location to associate orders with: ACE Fort Wayne.
             </p>
           </div>
           <button
@@ -849,7 +849,7 @@ function SyncModal({
                   </div>
                 </div>
                 <div className="text-sm text-[#1a1612] tabular-nums whitespace-nowrap">
-                  {p.price ? `$${(p.price / 100).toFixed(2)}` : "—"}
+                  {p.price ? `$${(p.price / 100).toFixed(2)}` : "None"}
                 </div>
               </li>
             ))}
@@ -864,7 +864,7 @@ function SyncModal({
             </div>
           ) : (
             <p className="text-xs text-[#a8a198]">
-              Demo only — no real API call is made.
+              Demo only. No real API call is made.
             </p>
           )}
           <div className="flex gap-3">
